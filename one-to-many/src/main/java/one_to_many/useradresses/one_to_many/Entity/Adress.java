@@ -21,7 +21,7 @@ public class Adress
     private String city;
     private String state;
     private String country;
-    private String pincode;
+    private String pincode ;
 
     @ManyToOne(fetch = FetchType.EAGER)
     @JoinColumn(name = "userid")
